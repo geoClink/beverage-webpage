@@ -2498,3 +2498,17 @@ footer img.footer-logo {
         font-size: clamp(2.5rem, 14vw, 4rem);
     }
 }
+/* Says plainly that this is a sample site */
+.sample-note {
+    position: relative;
+    z-index: 10;
+    grid-column: 1 / -1;
+    margin: 0 0 1.5rem;
+    padding: 0.6rem 1rem;
+    background: #111111;
+    color: #ffffff;
+    font-size: 0.875rem;
+    line-height: 1.5;
+    text-align: center;
+}
+.sample-note a { color: inherit; text-decoration: underline; }

@@ -100,7 +100,6 @@ document.addEventListener('DOMContentLoaded', () => {
         allocationForm.addEventListener('submit', (e) => {
             e.preventDefault();
             const email = document.getElementById('alloc-email')?.value;
-            const name = document.getElementById('alloc-name')?.value;
             
             if (!email) {
                 showInPageAlert(allocationForm, 'CRITICAL ERROR: Secure Dispatch Line (Email) is required for allocation.', true);
@@ -109,12 +108,12 @@ document.addEventListener('DOMContentLoaded', () => {
             
             const submitBtn = document.getElementById('allocation-submit-btn');
             if (submitBtn) {
-                submitBtn.textContent = 'TRANSACTION LOGGED';
+                submitBtn.textContent = 'NOTHING SENT';
                 submitBtn.style.background = '#2d5a27';
                 submitBtn.disabled = true;
             }
 
-            showInPageAlert(allocationForm, `RESERVATION LOGGED: Thank you, ${name || 'Operator'}. Your request has been queued.`);
+            showInPageAlert(allocationForm, 'This is a sample site, so nothing was sent or saved.');
             allocationForm.reset();
         });
     }
@@ -131,7 +130,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 return;
             }
             
-            showInPageAlert(newsletterForm, 'BROADCAST SUBSCRIBED: You will receive upcoming botanical archive drops.');
+            showInPageAlert(newsletterForm, 'This is a sample site, so nothing was sent or saved.');
             newsletterForm.reset();
         });
     }
