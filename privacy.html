@@ -10,6 +10,8 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Space+Mono:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
     <style>
+        html { overflow-wrap: break-word; }
+
         *, *::before, *::after {
             box-sizing: border-box;
             margin: 0;
@@ -33,11 +35,11 @@
             background-color: var(--bg);
             color: var(--text-main);
             font-family: var(--mono-font);
-            font-size: 13px;
+            font-size: 0.8125rem;
             line-height: 1.5;
-            padding: 2rem 1rem;
+            padding: min(2rem, 8.22vw) min(1rem, 4.11vw);
             min-height: 100vh;
-            padding-top: 6rem;
+            padding-top: min(6rem, 24.63vw);
         }
 
         .zine-container {
@@ -45,14 +47,14 @@
             margin: 0 auto;
             background-color: var(--surface);
             border: 2px solid var(--border);
-            padding: 3rem;
+            padding: min(3rem, 12.32vw);
             box-shadow: 6px 6px 0px rgba(45, 90, 39, 0.15);
         }
 
         .policy-header {
             border-bottom: 2px solid var(--border);
-            padding-bottom: 1.5rem;
-            margin-bottom: 2rem;
+            padding-bottom: min(1.5rem, 6.16vw);
+            margin-bottom: min(2rem, 8.22vw);
         }
 
         .policy-header span {
@@ -67,29 +69,29 @@
 
         .policy-header h1 {
             font-family: var(--display-font);
-            font-size: 2.2rem;
+            font-size: min(2.2rem, 9.58vw);
             font-weight: 400;
             color: var(--text-main);
         }
 
         .policy-content h3 {
             font-family: var(--display-font);
-            font-size: 1.25rem;
+            font-size: min(1.25rem, 7.7vw);
             font-weight: 400;
-            margin-top: 1.8rem;
-            margin-bottom: 0.6rem;
+            margin-top: min(1.8rem, 7.39vw);
+            margin-bottom: min(0.6rem, 2.47vw);
             color: var(--text-main);
         }
 
         .policy-content p, .policy-content ul {
             font-size: 0.85rem;
             color: var(--muted);
-            margin-bottom: 1rem;
+            margin-bottom: min(1rem, 4.11vw);
             line-height: 1.6;
         }
 
         .policy-content ul {
-            padding-left: 1.5rem;
+            padding-left: min(1.5rem, 6.16vw);
         }
 
         .policy-content li {
@@ -98,13 +100,13 @@
 
         .back-link {
             display: inline-block;
-            margin-top: 2rem;
+            margin-top: min(2rem, 8.22vw);
             font-size: 0.75rem;
             font-weight: 700;
             text-transform: uppercase;
             color: #ffffff;
             background: var(--accent);
-            padding: 0.7rem 1.2rem;
+            padding: min(0.7rem, 2.88vw) min(1.2rem, 4.93vw);
             text-decoration: none;
             border: 2px solid var(--border);
             box-shadow: 3px 3px 0px var(--border);
@@ -129,7 +131,7 @@
 
         <div class="policy-content">
             <p><strong>Effective Date:</strong> December 30, 2026</p>
-            <p>Botanical Archive is a sample site made by George Clinkscales Jr. to show his work. It is not a real business and nothing here is for sale.</p>
+            <p>Botanical Archive is a sample site made by Mitten Made Software to show its work. It is not a real business and nothing here is for sale.</p>
 
             <h3>What this site collects</h3>
             <p>Nothing. The two forms are examples: what you type stays on your device, is not sent anywhere and is not saved.</p>

@@ -26,13 +26,13 @@ body {
 background-color: transparent !important;
     color: var(--text-main);
     font-family: var(--mono-font);
-    font-size: 13px;
+    font-size: 0.8125rem;
     line-height: 1.4;
-    padding: 2rem 1rem;
+    padding: min(2rem, 8.22vw) min(1rem, 4.11vw);
     min-height: 100vh;
     position: relative;
     overflow-x: hidden;
-    padding-top: 5rem !important;
+    padding-top: min(5rem, 20.52vw) !important;
 }
 
 /* Animated Breathing Cannabis Background */
@@ -50,7 +50,7 @@ background-color: transparent !important;
     background-size: cover;
     background-position: center;
     filter: contrast(130%) brightness(65%) saturate(110%);
-    transition: transform 0.1s cubic-bezier(0, 0, 0.2, 1), filter 1s ease;
+    transition: transform 0.1s cubic-bezier(0, 0, 0.2, 1);
     animation: watermarkBreathe 16s ease-in-out infinite alternate;
 }
 
@@ -58,15 +58,12 @@ background-color: transparent !important;
 @keyframes watermarkBreathe {
     0% {
         transform: scale(1) rotate(0deg);
-        filter: contrast(125%) brightness(62%) saturate(110%);
     }
     50% {
         transform: scale(1.04) rotate(0.3deg);
-        filter: contrast(135%) brightness(67%) saturate(115%);
     }
     100% {
         transform: scale(1.01) rotate(-0.2deg);
-        filter: contrast(130%) brightness(65%) saturate(110%);
     }
 }
 
@@ -150,7 +147,7 @@ background-color: transparent !important;}
     .zine-nav .logo-container {
         position: absolute !important;
         top: 18px !important;
-        left: -4.5rem !important;
+        left: max(-4.5rem, -18.47vw) !important;
         z-index: 1005 !important;
         overflow: visible !important;
     }
@@ -185,7 +182,7 @@ background-color: transparent !important;}
 
 
 .creator-hero-block {
-    margin-top: 5rem;
+    margin-top: min(5rem, 20.52vw);
 }
 
 /* Ticker Bar */
@@ -213,7 +210,7 @@ background-color: transparent !important;}
 }
 
 .ticker-move span {
-    margin-right: 2.5rem;
+    margin-right: min(2.5rem, 10.27vw);
 }
 
 @keyframes ticker {
@@ -233,7 +230,7 @@ background-color: transparent !important;}
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding: 0 2rem;
+    padding: 0 min(2rem, 8.22vw);
     z-index: 999;
     box-shadow: 0px 3px 0px rgba(45, 90, 39, 0.1);
     overflow: visible !important;
@@ -256,7 +253,7 @@ background-color: transparent !important;}
 
 .nav-links {
     display: flex;
-    gap: 1.5rem;
+    gap: min(1.5rem, 6.16vw);
     align-items: center;
 }
 
@@ -278,7 +275,7 @@ background-color: transparent !important;}
 .nav-cta {
     background: var(--accent);
     color: #ffffff !important;
-    padding: 0.3rem 0.6rem;
+    padding: 0.3rem min(0.6rem, 2.47vw);
     border: 1px solid var(--border);
     box-shadow: 2px 2px 0px var(--border);
 }
@@ -292,7 +289,7 @@ background-color: transparent !important;}
 /* Main Container */
 .zine-container {
     max-width: 1200px;
-    margin: 5rem auto 2rem auto;
+    margin: min(5rem, 20.52vw) auto min(2rem, 8.22vw) auto;
     background-color: var(--bg);
     color: var(--text-main);
     position: relative;
@@ -306,8 +303,8 @@ header {
     align-items: center;
     background: var(--surface);
     border: 2px solid var(--border);
-    padding: 1rem 1.5rem;
-    margin-bottom: 1.5rem;
+    padding: min(1rem, 4.11vw) min(1.5rem, 6.16vw);
+    margin-bottom: min(1.5rem, 6.16vw);
     box-shadow: 4px 4px 0px rgba(45, 90, 39, 0.15);
 }
 
@@ -353,7 +350,7 @@ header {
 .batch-tag {
     background: var(--accent);
     color: #ffffff;
-    padding: 0.25rem 0.6rem;
+    padding: 0.25rem min(0.6rem, 2.47vw);
     font-weight: 700;
     border: 1px solid var(--border);
     letter-spacing: 0.05em;
@@ -363,11 +360,11 @@ header {
 .creator-hero-block {
     background: var(--surface);
     border: 2px solid var(--border);
-    padding: 2.5rem;
-    margin-bottom: 1.5rem;
+    padding: min(2.5rem, 10.27vw);
+    margin-bottom: min(1.5rem, 6.16vw);
     display: grid;
     grid-template-columns: 1.3fr 1fr;
-    gap: 2rem;
+    gap: min(2rem, 8.22vw);
     align-items: center;
     box-shadow: 5px 5px 0px rgba(45, 90, 39, 0.15);
     transform: rotate(-0.3deg);
@@ -378,7 +375,7 @@ header {
     font-size: clamp(1.8rem, 2.5vw, 2.4rem);
     font-weight: 400;
     line-height: 1.1;
-    margin-bottom: 1rem;
+    margin-bottom: min(1rem, 4.11vw);
     color: var(--text-main);
 }
 
@@ -396,17 +393,17 @@ header {
     .creator-hero-block {
         grid-template-columns: 1fr;
         transform: rotate(-2deg);
-        padding: 1.5rem;
+        padding: min(1.5rem, 6.16vw);
     }
 
     .creator-hero-block {
         display: flex !important;
         flex-direction: column !important;
-        gap: 1.5rem !important;
+        gap: min(1.5rem, 6.16vw) !important;
         width: 100% !important;
         margin-left: 0 !important;
         margin-right: 0 !important;
-        padding: 1.2rem !important;
+        padding: min(1.2rem, 4.93vw) !important;
         box-sizing: border-box !important;
         transform: none; /* Removes desktop rotation tilt; no !important so shake animation can override */
     }
@@ -439,9 +436,9 @@ header {
 .strike-block {
     display: grid;
     grid-template-columns: 1.2fr 1fr;
-    gap: 1.5rem;
+    gap: min(1.5rem, 6.16vw);
     align-items: start;
-    margin-bottom: 1.5rem;
+    margin-bottom: min(1.5rem, 6.16vw);
 }
 
 @media(max-width: 960px) {
@@ -451,14 +448,14 @@ header {
 .left-wing, .right-wing {
     display: flex;
     flex-direction: column;
-    gap: 1.5rem;
+    gap: min(1.5rem, 6.16vw);
 }
 
 /* Raw Art Module */
 .raw-art-module {
     background: var(--surface);
     border: 2px solid var(--border);
-    padding: 0.75rem;
+    padding: min(0.75rem, 3.09vw);
     box-shadow: 4px 4px 0px rgba(45, 90, 39, 0.15);
     transform: rotate(-1deg);
     transition: transform 0.2s ease;
@@ -472,7 +469,7 @@ header {
     font-size: 0.68rem;
     font-weight: 700;
     color: var(--accent);
-    margin-bottom: 0.5rem;
+    margin-bottom: min(0.5rem, 2.06vw);
     letter-spacing: 0.08em;
     text-transform: uppercase;
 }
@@ -489,13 +486,13 @@ header {
 .form-module {
     background: var(--surface);
     border: 2px solid var(--border);
-    padding: 1.8rem;
+    padding: min(1.8rem, 7.39vw);
     box-shadow: 5px 5px 0px rgba(45, 90, 39, 0.15);
 }
 
 .form-module h2 {
     font-family: var(--display-font);
-    font-size: 1.5rem;
+    font-size: min(1.5rem, 7.7vw);
     font-weight: 400;
     letter-spacing: -0.02em;
     margin-bottom: 0.2rem;
@@ -505,19 +502,19 @@ header {
     font-size: 0.72rem;
     font-weight: 700;
     color: var(--accent);
-    margin-bottom: 0.8rem;
+    margin-bottom: min(0.8rem, 3.29vw);
     text-transform: uppercase;
 }
 
 .form-module > p {
     font-size: 0.82rem;
     color: var(--muted);
-    margin-bottom: 1.2rem;
+    margin-bottom: min(1.2rem, 4.93vw);
     line-height: 1.4;
 }
 
 .input-line {
-    margin-bottom: 0.9rem;
+    margin-bottom: min(0.9rem, 3.7vw);
 }
 
 .input-line label {
@@ -534,7 +531,7 @@ input, textarea {
     width: 100%;
     background: var(--surface-tint);
     border: 2px solid var(--border);
-    padding: 0.7rem 0.8rem;
+    padding: min(0.7rem, 2.88vw) min(0.8rem, 3.29vw);
     font-family: var(--mono-font);
     font-size: 0.82rem;
     color: var(--text-main);
@@ -550,7 +547,7 @@ input:focus, textarea:focus {
 
 textarea {
     resize: none;
-    height: 75px;
+    height: calc(7.1875rem - 40px); /* 75px at normal text, and the whole hint still shows at double */
 }
 
 button[type="submit"] {
@@ -558,7 +555,7 @@ button[type="submit"] {
     background: var(--accent);
     color: #ffffff;
     border: 2px solid var(--border);
-    padding: 0.8rem;
+    padding: min(0.8rem, 3.29vw);
     font-family: var(--mono-font);
     font-weight: 700;
     font-size: 0.82rem;
@@ -589,7 +586,7 @@ button[type="submit"]:active {
     background: var(--surface) !important;
     border: 2px solid var(--border) !important;
     box-shadow: 6px 6px 0px rgba(45, 90, 39, 0.15) !important;
-    margin-bottom: 1.5rem !important;
+    margin-bottom: min(1.5rem, 6.16vw) !important;
     position: relative;
     transform: rotate(0.3deg);
 }
@@ -604,7 +601,7 @@ button[type="submit"]:active {
     background: transparent !important;
     border: none !important;
     box-shadow: none !important;
-    padding: 2.2rem 1.8rem !important;
+    padding: min(2.2rem, 9.04vw) min(1.8rem, 7.39vw) !important;
     position: relative;
     display: flex;
     flex-direction: column;
@@ -655,7 +652,7 @@ button[type="submit"]:active {
 .arch-badge-corner {
     position: absolute;
     top: 1rem;
-    right: 1rem;
+    right: min(1rem, 4.11vw);
     width: 36px;
     height: 36px;
     overflow: hidden;
@@ -675,16 +672,16 @@ button[type="submit"]:active {
     font-size: 0.7rem;
     font-weight: 700;
     color: var(--accent);
-    margin-bottom: 0.6rem;
+    margin-bottom: min(0.6rem, 2.47vw);
     text-transform: uppercase;
     letter-spacing: 0.08em;
 }
 
 .arch-box h3 {
     font-family: var(--display-font);
-    font-size: 1.35rem;
+    font-size: min(1.35rem, 6.93vw);
     font-weight: 400;
-    margin-bottom: 0.8rem;
+    margin-bottom: min(0.8rem, 3.29vw);
     line-height: 1.2;
 }
 
@@ -692,7 +689,7 @@ button[type="submit"]:active {
     font-size: 0.82rem;
     color: var(--muted);
     line-height: 1.5;
-    margin-bottom: 1.2rem;
+    margin-bottom: min(1.2rem, 4.93vw);
 }
 
 .arch-status {
@@ -700,14 +697,14 @@ button[type="submit"]:active {
     font-weight: 700;
     color: var(--accent);
     border-top: 1px dashed var(--border);
-    padding-top: 0.7rem;
+    padding-top: min(0.7rem, 2.88vw);
     text-transform: uppercase;
 }
 
 .highlight-status {
     background: var(--accent);
     color: #ffffff;
-    padding: 0.25rem 0.5rem;
+    padding: 0.25rem min(0.5rem, 2.06vw);
     display: inline-block;
     border: 1px solid var(--border);
 }
@@ -716,8 +713,8 @@ button[type="submit"]:active {
 .process-ledger {
     background: var(--surface);
     border: 2px solid var(--border);
-    padding: 1.4rem 2.2rem 2.2rem;
-    margin-bottom: 1.5rem;
+    padding: min(1.4rem, 5.75vw) min(2.2rem, 9.04vw) min(2.2rem, 9.04vw);
+    margin-bottom: min(1.5rem, 6.16vw);
     box-shadow: 5px 5px 0px rgba(45, 90, 39, 0.15);
     transform: rotate(-0.3deg);
     position: relative;
@@ -725,12 +722,12 @@ button[type="submit"]:active {
 }
 
 .process-header {
-    margin-bottom: 1rem;
+    margin-bottom: min(1rem, 4.11vw);
     display: flex;
     justify-content: space-between;
     align-items: flex-end;
     border-bottom: 2px solid var(--border);
-    padding-bottom: 0.6rem;
+    padding-bottom: min(0.6rem, 2.47vw);
 }
 
 .process-header span {
@@ -745,7 +742,7 @@ button[type="submit"]:active {
 
 .process-header h2 {
     font-family: var(--display-font);
-    font-size: 1.6rem;
+    font-size: min(1.6rem, 8.22vw);
     font-weight: 400;
     margin: 0;
 }
@@ -761,17 +758,17 @@ button[type="submit"]:active {
 .process-stream-grid {
     display: flex;
     flex-direction: column;
-    gap: 1.2rem;
-    padding: 0.6rem 0;
+    gap: min(1.2rem, 4.93vw);
+    padding: min(0.6rem, 2.47vw) 0;
 }
 
 .process-stream-item {
     background: var(--bg);
     border: 2px solid var(--border);
-    padding: 1.4rem 1.6rem;
+    padding: min(1.4rem, 5.75vw) min(1.6rem, 6.57vw);
     display: grid;
     grid-template-columns: 130px 1fr;
-    gap: 1.5rem;
+    gap: min(1.5rem, 6.16vw);
     align-items: center;
     box-shadow: 4px 4px 0px rgba(45, 90, 39, 0.12);
     transition: transform 0.2s ease, box-shadow 0.2s ease;
@@ -798,14 +795,14 @@ button[type="submit"]:active {
 .stream-marker-col {
     display: flex;
     align-items: center;
-    gap: 0.8rem;
+    gap: min(0.8rem, 3.29vw);
     border-right: 1px dashed var(--border);
-    padding-right: 1rem;
+    padding-right: min(1rem, 4.11vw);
 }
 
 .stream-index {
     font-family: var(--display-font);
-    font-size: 1.6rem;
+    font-size: min(1.6rem, 8.22vw);
     color: var(--accent);
     line-height: 1;
 }
@@ -822,7 +819,7 @@ button[type="submit"]:active {
 
 .stream-text-col h3 {
     font-family: var(--display-font);
-    font-size: 1.15rem;
+    font-size: min(1.15rem, 7.09vw);
     font-weight: 400;
     margin-bottom: 0.3rem;
 }
@@ -837,8 +834,8 @@ button[type="submit"]:active {
 .faq-module {
     background: var(--surface);
     border: 2px solid var(--border);
-    padding: 2.2rem;
-    margin-bottom: 1.5rem;
+    padding: min(2.2rem, 9.04vw);
+    margin-bottom: min(1.5rem, 6.16vw);
     box-shadow: 5px 5px 0px rgba(45, 90, 39, 0.15);
 }
 
@@ -846,7 +843,7 @@ button[type="submit"]:active {
     font-size: 0.7rem;
     font-weight: 700;
     color: var(--accent);
-    margin-bottom: 0.5rem;
+    margin-bottom: min(0.5rem, 2.06vw);
     letter-spacing: 0.08em;
     text-transform: uppercase;
 }
@@ -854,8 +851,8 @@ button[type="submit"]:active {
 .faq-index-grid {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
-    gap: 1.2rem;
-    margin-top: 1.2rem;
+    gap: min(1.2rem, 4.93vw);
+    margin-top: min(1.2rem, 4.93vw);
 }
 
 @media(max-width: 768px) {
@@ -865,7 +862,7 @@ button[type="submit"]:active {
 .faq-index-card {
     background: var(--bg);
     border: 2px solid var(--border);
-    padding: 1.4rem;
+    padding: min(1.4rem, 5.75vw);
     position: relative;
     overflow: hidden;
     box-shadow: 3px 3px 0px rgba(45, 90, 39, 0.12);
@@ -885,13 +882,13 @@ button[type="submit"]:active {
     justify-content: space-between;
     align-items: center;
     border-bottom: 1px dashed var(--border);
-    padding-bottom: 0.5rem;
-    margin-bottom: 0.8rem;
+    padding-bottom: min(0.5rem, 2.06vw);
+    margin-bottom: min(0.8rem, 3.29vw);
 }
 
 .faq-index-code {
     font-family: var(--display-font);
-    font-size: 1.2rem;
+    font-size: min(1.2rem, 7.39vw);
     color: var(--accent);
 }
 
@@ -929,7 +926,7 @@ button[type="submit"]:active {
     background: var(--surface);
     border: 2px solid var(--border);
     border-radius: 4px;
-    padding: 1.5rem;
+    padding: min(1.5rem, 6.16vw);
     overflow: hidden;
     box-shadow: 4px 4px 0px rgba(45, 90, 39, 0.15);
     display: flex;
@@ -952,7 +949,7 @@ button[type="submit"]:active {
     justify-content: center;
     background: #fbf9f4; /* Clean warm paper background tone */
     border: 1px solid var(--border);
-    margin-bottom: 1.2rem;
+    margin-bottom: min(1.2rem, 4.93vw);
 }
 
 .product-card .product-image-container img {
@@ -976,9 +973,9 @@ button[type="submit"]:active {
 
 /* Product typography and metadata inside the card */
 .product-card h3 {
-    font-size: 1.25rem;
+    font-size: min(1.25rem, 7.7vw);
     font-weight: 700;
-    margin-bottom: 0.5rem;
+    margin-bottom: min(0.5rem, 2.06vw);
     letter-spacing: -0.01em;
     color: var(--text-main);
 }
@@ -988,7 +985,7 @@ button[type="submit"]:active {
     color: var(--text-muted);
     text-align: center;
     line-height: 1.4;
-    margin-bottom: 1rem;
+    margin-bottom: min(1rem, 4.11vw);
 }
 
 /* Badge or spec tag matching your zine aesthetic */
@@ -999,7 +996,7 @@ button[type="submit"]:active {
     font-size: 0.7rem;
     text-transform: uppercase;
     letter-spacing: 0.05em;
-    padding: 0.3rem 0.6rem;
+    padding: 0.3rem min(0.6rem, 2.47vw);
     font-weight: 600;
 }
 
@@ -1079,7 +1076,7 @@ html {
 #allocation-form,
 .form-module {
     scroll-margin-top: 160px !important;
-    padding-top: 2.5rem !important;
+    padding-top: min(2.5rem, 10.27vw) !important;
 }
 
 /* 1. Hero Section Breathing Room & Layout */
@@ -1184,7 +1181,7 @@ html {
 @media (max-width: 768px) {
     /* 1. Reset body and html padding to prevent horizontal shift */
     body {
-       padding: 0 0.5rem 1rem 0.5rem !important;
+       padding: 0 min(0.5rem, 2.06vw) min(1rem, 4.11vw) min(0.5rem, 2.06vw) !important;
         padding-top: 45px !important;
     }
 
@@ -1203,7 +1200,7 @@ html {
         left: 0 !important;
         width: 100vw !important;
         height: 100px !important;
-        padding: 0 1rem !important;
+        padding: 0 min(1rem, 4.11vw) !important;
         display: flex !important;
         justify-content: flex-start !important;
         align-items: center !important;
@@ -1218,7 +1215,7 @@ html {
     .zine-nav .logo-container {
         position: absolute !important;
         top: 18px !important;
-        left: -5.5rem !important;
+        left: max(-5.5rem, -22.57vw) !important;
         z-index: 1005 !important;
         overflow: visible !important;
     }
@@ -1251,7 +1248,7 @@ html {
     .zine-nav .nav-links .nav-cta {
         display: inline-block !important;
         font-size: 0.85rem !important;
-        padding: 0.6rem 0.7rem !important;
+        padding: min(0.6rem, 2.47vw) min(0.7rem, 2.88vw) !important;
         margin: -30px !important;
         white-space: nowrap !important;
         box-shadow: 2px 2px 0px var(--border) !important;
@@ -1260,9 +1257,9 @@ html {
     /* 7. Stack header component */
     header {
         flex-direction: column;
-        gap: 0.8rem;
+        gap: min(0.8rem, 3.29vw);
         align-items: flex-start;
-        padding: 1rem;
+        padding: min(1rem, 4.11vw);
     }
 
     /* 8. Grid and card layout adjustments for single-column mobile view */
@@ -1283,8 +1280,8 @@ html {
     .faq-module,
     .arch-box,
     .raw-art-module {
-        padding: 1rem !important;
-        margin-bottom: 1rem;
+        padding: min(1rem, 4.11vw) !important;
+        margin-bottom: min(1rem, 4.11vw);
         box-shadow: 2px 2px 0px rgba(45, 90, 39, 0.15);
     }
 
@@ -1297,12 +1294,12 @@ html {
     }
 
     .process-header {
-        margin-bottom: 0.8rem !important;
+        margin-bottom: min(0.8rem, 3.29vw) !important;
     }
 
     .allocation-footer-box {
         flex-direction: column;
-        gap: 1rem;
+        gap: min(1rem, 4.11vw);
         align-items: flex-start;
     }
 
@@ -1314,13 +1311,13 @@ html {
     .zine-content span {
         word-break: normal !important;
         overflow-wrap: break-word !important;
-        hyphens: auto !important;
+        hyphens: manual !important;
     }
 
     /* Scale down overly massive headings that force awkward word-wrapping */
     .creator-hero-block h1, 
     .creator-hero-block h2 {
-        font-size: 1.5rem !important;
+        font-size: min(1.5rem, 7.7vw) !important;
         line-height: 1.2 !important;
     }
 
@@ -1341,7 +1338,7 @@ html {
     .arch-box div[style*="flex"] {
         display: flex !important;
         flex-direction: column !important;
-        gap: 0.8rem !important;
+        gap: min(0.8rem, 3.29vw) !important;
         align-items: stretch !important;
         width: 100% !important;
     }
@@ -1365,8 +1362,8 @@ html {
         max-width: 100% !important;
         overflow-x: hidden !important;
         box-sizing: border-box !important;
-        padding-left: 0.5rem !important;
-        padding-right: 0.5rem !important;
+        padding-left: min(0.5rem, 2.06vw) !important;
+        padding-right: min(0.5rem, 2.06vw) !important;
         margin-left: 0 !important;
         margin-right: 0 !important;
     }
@@ -1388,8 +1385,8 @@ html {
         background: var(--surface, #ffffff) !important;
         border: 3px solid var(--border, #2d5a27) !important;
         border-radius: 0px !important;
-        padding: 1.8rem 1.2rem !important;
-        margin-top: 0.5rem !important;
+        padding: min(1.8rem, 7.39vw) min(1.2rem, 4.93vw) !important;
+        margin-top: min(0.5rem, 2.06vw) !important;
         box-shadow: 5px 5px 0px var(--border, #2d5a27) !important;
         position: relative !important;
     }
@@ -1403,18 +1400,18 @@ html {
         font-weight: 800 !important;
         letter-spacing: 0.15em !important;
         text-transform: uppercase !important;
-        padding: 0.25rem 0.5rem !important;
-        margin-bottom: 1rem !important;
+        padding: 0.25rem min(0.5rem, 2.06vw) !important;
+        margin-bottom: min(1rem, 4.11vw) !important;
     }
 
     /* 3. Give the headline true hero weight and presence */
     .creator-hero-block:first-of-type h1,
     .creator-hero-block:first-of-type h2 {
-        font-size: 2rem !important;
+        font-size: min(2rem, 8.71vw) !important;
         line-height: 1.1 !important;
         font-weight: 900 !important;
         letter-spacing: -0.03em !important;
-        margin-bottom: 1.2rem !important;
+        margin-bottom: min(1.2rem, 4.93vw) !important;
         text-transform: uppercase !important;
     }
 
@@ -1424,17 +1421,17 @@ html {
         line-height: 1.5 !important;
         font-weight: 600 !important;
         border-left: 3px solid var(--border, #2d5a27) !important;
-        padding-left: 0.8rem !important;
-        margin-top: 0.5rem !important;
+        padding-left: min(0.8rem, 3.29vw) !important;
+        margin-top: min(0.5rem, 2.06vw) !important;
         margin-bottom: 0 !important;
     }
 
     .mobile-primary-hero {
-        margin-bottom: 1.5rem !important;
+        margin-bottom: min(1.5rem, 6.16vw) !important;
     }
     
     .mobile-primary-hero h1 {
-        font-size: 2rem !important;
+        font-size: min(2rem, 8.71vw) !important;
     }
 }
 
@@ -1450,7 +1447,7 @@ html {
     align-items: center;
     justify-content: center;
     perspective: 1200px;
-    margin: 1rem 0 1.2rem 0;
+    margin: min(1rem, 4.11vw) 0 min(1.2rem, 4.93vw) 0;
     background: radial-gradient(circle at center, var(--surface-tint) 0%, rgba(242, 247, 237, 0.2) 70%);
     border: 1px dashed var(--border);
     overflow: hidden;
@@ -1496,8 +1493,8 @@ html {
 .field-journal-module {
     background: var(--surface-tint) !important;
     border: 2px solid var(--border);
-    padding: 2.2rem;
-    margin-bottom: 1.5rem;
+    padding: min(2.2rem, 9.04vw);
+    margin-bottom: min(1.5rem, 6.16vw);
     box-shadow: 5px 5px 0px rgba(45, 90, 39, 0.15);
     transform: rotate(0.2deg);
 }
@@ -1506,7 +1503,7 @@ html {
 .use-case-card {
     background: var(--surface-tint) !important;
     border: 2px solid var(--border);
-    padding: 1.4rem;
+    padding: min(1.4rem, 5.75vw);
     position: relative;
     box-shadow: 3px 3px 0px rgba(45, 90, 39, 0.12);
     transition: transform 0.2s ease, box-shadow 0.2s ease;
@@ -1540,8 +1537,8 @@ html {
 .journal-header {
     background: #ffffff !important;
     border: 2px solid var(--border) !important;
-    padding: 2rem !important;
-    margin-bottom: 2rem !important;
+    padding: min(2rem, 8.22vw) !important;
+    margin-bottom: min(2rem, 8.22vw) !important;
     box-shadow: 6px 6px 0px var(--border) !important;
     position: relative;
     z-index: 2;
@@ -1567,8 +1564,8 @@ html {
 .use-cases-grid {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
-    gap: 1.2rem;
-    margin-bottom: 1.5rem;
+    gap: min(1.2rem, 4.93vw);
+    margin-bottom: min(1.5rem, 6.16vw);
 }
 
 @media(max-width: 960px) {
@@ -1580,7 +1577,7 @@ html {
 .use-case-card {
     background: var(--bg);
     border: 2px solid var(--border);
-    padding: 1.4rem;
+    padding: min(1.4rem, 5.75vw);
     position: relative;
     box-shadow: 3px 3px 0px rgba(45, 90, 39, 0.12);
     transition: transform 0.2s ease, box-shadow 0.2s ease;
@@ -1600,10 +1597,10 @@ html {
 
 .use-case-index {
     font-family: var(--display-font);
-    font-size: 1.2rem;
+    font-size: min(1.2rem, 7.39vw);
     color: var(--accent);
     display: block;
-    margin-bottom: 0.5rem;
+    margin-bottom: min(0.5rem, 2.06vw);
     border-bottom: 1px dashed var(--border);
     padding-bottom: 0.3rem;
 }
@@ -1612,7 +1609,7 @@ html {
     font-family: var(--display-font);
     font-size: 1.1rem;
     font-weight: 400;
-    margin-bottom: 0.5rem;
+    margin-bottom: min(0.5rem, 2.06vw);
 }
 
 .use-case-card p {
@@ -1625,7 +1622,7 @@ html {
 .allocation-footer-box {
     background: var(--surface-tint);
     border: 2px solid var(--border);
-    padding: 1.5rem;
+    padding: min(1.5rem, 6.16vw);
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -1635,14 +1632,14 @@ html {
 @media(max-width: 768px) {
     .allocation-footer-box {
         flex-direction: column;
-        gap: 1rem;
+        gap: min(1rem, 4.11vw);
         align-items: flex-start;
     }
 }
 
 .allocation-text h3 {
     font-family: var(--display-font);
-    font-size: 1.2rem;
+    font-size: min(1.2rem, 7.39vw);
     font-weight: 400;
     margin-bottom: 0.2rem;
 }
@@ -1655,7 +1652,7 @@ html {
 .allocation-cta {
     background: var(--accent);
     color: #ffffff;
-    padding: 0.7rem 1.2rem;
+    padding: min(0.7rem, 2.88vw) min(1.2rem, 4.93vw);
     border: 2px solid var(--border);
     font-weight: 700;
     text-transform: uppercase;
@@ -1894,8 +1891,8 @@ button:hover,
         color: var(--accent);
         background: var(--accent-light);
         border: 1.5px solid var(--border);
-        padding: 0.45rem 0.8rem;
-        margin: -1.8rem 0 1.5rem 1rem;
+        padding: 0.45rem min(0.8rem, 3.29vw);
+        margin: max(-1.8rem, -7.39vw) 0 min(1.5rem, 6.16vw) min(1rem, 4.11vw);
         width: fit-content;
         box-shadow: 2px 2px 0px var(--border);
         animation: swipeNudge 1.8s ease-in-out infinite;
@@ -1914,8 +1911,8 @@ button:hover,
         overflow-y: visible !important;
         scroll-snap-type: x mandatory !important;
         -webkit-overflow-scrolling: touch !important;
-        gap: 1rem !important;
-        padding: 0.5rem 1rem 1.5rem 1rem !important;
+        gap: min(1rem, 4.11vw) !important;
+        padding: min(0.5rem, 2.06vw) min(1rem, 4.11vw) min(1.5rem, 6.16vw) min(1rem, 4.11vw) !important;
         max-width: 100% !important;
         box-sizing: border-box !important;
         scrollbar-width: none !important;
@@ -1944,9 +1941,9 @@ footer {
     display: grid;
     grid-template-columns: 1.5fr 1fr 1fr;
     align-items: start;
-    column-gap: 2rem;
-    row-gap: 0.5rem;
-    padding: 1rem 2rem 1.25rem 1rem;
+    column-gap: min(2rem, 8.22vw);
+    row-gap: min(0.5rem, 2.06vw);
+    padding: min(1rem, 4.11vw) min(2rem, 8.22vw) min(1.25rem, 5.14vw) min(1rem, 4.11vw);
     background-color: #1a2318;
     color: #ffffff;
 }
@@ -1969,7 +1966,7 @@ footer img.footer-logo {
 
 .footer-brand {
     font-family: var(--display-font);
-    font-size: 1.3rem;
+    font-size: min(1.3rem, 8.01vw);
     font-weight: 400;
     color: #ffffff;
     margin-bottom: 0.25rem;
@@ -1989,7 +1986,7 @@ footer img.footer-logo {
     text-transform: uppercase;
     letter-spacing: 0.08em;
     color: #ffffff;
-    margin-bottom: 0.8rem;
+    margin-bottom: min(0.8rem, 3.29vw);
     padding-bottom: 0.3rem;
     border-bottom: 1px dashed #3a4d36;
 }
@@ -1997,7 +1994,7 @@ footer img.footer-logo {
 .footer-links {
     display: flex;
     flex-direction: column;
-    gap: 0.5rem;
+    gap: min(0.5rem, 2.06vw);
 }
 
 .footer-links a,
@@ -2015,8 +2012,8 @@ footer img.footer-logo {
 @media (max-width: 768px) {
     footer {
         grid-template-columns: 1fr;
-        padding: 1rem;
-        gap: 1.5rem;
+        padding: min(1rem, 4.11vw);
+        gap: min(1.5rem, 6.16vw);
     }
 
     footer img.footer-logo {
@@ -2076,7 +2073,7 @@ footer img.footer-logo {
     display: flex;
     align-items: center;
     justify-content: center;
-    gap: 2.5rem;
+    gap: min(2.5rem, 10.27vw);
     position: relative;
     z-index: 1;
 }
@@ -2091,7 +2088,7 @@ footer img.footer-logo {
 .tiktok-corner-logo {
     position: absolute;
     top: -3.5rem;
-    left: -4.5rem;
+    left: max(-4.5rem, -18.47vw);
     width: clamp(300px, 18vw, 180px);
     height: auto;
     opacity: 0.12;
@@ -2378,7 +2375,7 @@ footer img.footer-logo {
         left: 0 !important;
         width: 100vw !important;
         height: 100px !important;
-        padding: 0 1.5rem !important;
+        padding: 0 min(1.5rem, 6.16vw) !important;
         display: flex !important;
         justify-content: space-between !important;
         align-items: center !important;
@@ -2414,9 +2411,9 @@ footer img.footer-logo {
     .zine-nav .nav-links {
         display: flex !important;
         align-items: center !important;
-        gap: 0.9rem !important;
+        gap: min(0.9rem, 3.7vw) !important;
         margin: 0 !important;
-        margin-right: 4rem !important;
+        margin-right: min(4rem, 16.42vw) !important;
         flex-shrink: 1 !important;
     }
 
@@ -2429,7 +2426,7 @@ footer img.footer-logo {
     .zine-nav .nav-links .nav-cta {
         margin: 0 !important;
         font-size: 0.58rem !important;
-        padding: 0.3rem 0.5rem !important;
+        padding: 0.3rem min(0.5rem, 2.06vw) !important;
         box-shadow: 2px 2px 0px var(--border) !important;
         white-space: nowrap !important;
     }
@@ -2442,8 +2439,8 @@ footer img.footer-logo {
         overflow-y: visible !important;
         scroll-snap-type: x mandatory !important;
         -webkit-overflow-scrolling: touch !important;
-        gap: 1.25rem !important;
-        padding: 0.5rem 1.5rem 1.5rem 1.5rem !important;
+        gap: min(1.25rem, 5.14vw) !important;
+        padding: min(0.5rem, 2.06vw) min(1.5rem, 6.16vw) min(1.5rem, 6.16vw) min(1.5rem, 6.16vw) !important;
         max-width: 100% !important;
         box-sizing: border-box !important;
         scrollbar-width: none !important;
@@ -2476,8 +2473,8 @@ footer img.footer-logo {
         color: var(--accent) !important;
         background: var(--accent-light) !important;
         border: 1.5px solid var(--border) !important;
-        padding: 0.45rem 0.8rem !important;
-        margin: -1.8rem 0 1.5rem 1.5rem !important;
+        padding: 0.45rem min(0.8rem, 3.29vw) !important;
+        margin: max(-1.8rem, -7.39vw) 0 min(1.5rem, 6.16vw) min(1.5rem, 6.16vw) !important;
         width: fit-content !important;
         box-shadow: 2px 2px 0px var(--border) !important;
         animation: swipeNudge 1.8s ease-in-out infinite !important;
@@ -2489,7 +2486,7 @@ footer img.footer-logo {
 @media (max-width: 680px) {
     .tiktok-inner {
         flex-direction: column;
-        gap: 2.5rem;
+        gap: min(2.5rem, 10.27vw);
     }
     .tiktok-text-col {
         text-align: center;
@@ -2503,8 +2500,8 @@ footer img.footer-logo {
     position: relative;
     z-index: 10;
     grid-column: 1 / -1;
-    margin: 0 0 1.5rem;
-    padding: 0.6rem 1rem;
+    margin: 0 0 min(1.5rem, 6.16vw);
+    padding: min(0.6rem, 2.47vw) min(1rem, 4.11vw);
     background: #111111;
     color: #ffffff;
     font-size: 0.875rem;
@@ -2512,3 +2509,55 @@ footer img.footer-logo {
     text-align: center;
 }
 .sample-note a { color: inherit; text-decoration: underline; }
+@media (max-width: 768px) { .sample-note { margin-top: min(2rem, 10vw); } } /* clears the round logo hanging from the bar */
+
+/* =================================================================
+   LARGE TEXT ON PHONES (text size doubled, 320px wide and up)
+   Gaps and headlines above stop growing at a share of the screen (the vw half of each min());
+   these rules let buttons and labels wrap instead of running off the side.
+   ================================================================ */
+html { overflow-wrap: break-word; }
+
+.allocation-cta,
+.brand-btn,
+button[type="submit"] {
+    white-space: normal;
+    text-align: center;
+    max-width: 100%;
+}
+
+.faq-index-category { max-width: 100%; }
+
+@media (max-width: 768px) {
+    /* The moving banner grows by a third, and the menu bar starts right under it */
+    .ticker-wrap { font-size: min(0.72rem, 3.9vw); padding-block: min(0.35rem, 1.44vw); }
+    .zine-nav { top: max(25px, calc(min(0.72rem, 3.9vw) * 1.28 + 10px)) !important; }
+
+    .zine-nav .nav-links .nav-cta {
+        font-size: min(0.85rem, 5.7vw) !important;
+        line-height: 1.2 !important;
+        white-space: normal !important;
+        text-align: center;
+        max-width: calc(100vw - 180px); /* the room beside the stamp logo */
+    }
+}
+
+/* On a laptop the menu stays on one line beside the logo */
+@media (min-width: 961px) {
+    .zine-nav .nav-links { gap: min(1.5rem, 1.88vw); }
+    .zine-nav .nav-links a { font-size: min(0.72rem, 1.19vw); }
+}
+
+/* The smallest phones: narrower card edges, so "Hospitality" and "sophisticated" stay whole in large text */
+@media (max-width: 360px) {
+    .use-case-card,
+    .faq-index-card,
+    .product-card { padding-inline: min(0.75rem, 3vw) !important; }
+    .use-case-card h3 { font-size: min(1.2rem, 6.4vw) !important; }
+}
+
+/* Nothing moves for visitors whose phone or computer is set to less motion */
+@media (prefers-reduced-motion: reduce) {
+    .logo-rolling,
+    *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+}

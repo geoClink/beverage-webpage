@@ -133,11 +133,12 @@ export function initModelViewer(containerId, modelPath, customScale = 2.5, yOffs
         console.error(`Error loading ${modelPath}:`, error); 
     }); 
 
+    const still = matchMedia('(prefers-reduced-motion: reduce)').matches; // the can holds still for visitors who ask for less motion
     function animate() { 
         requestAnimationFrame(animate); 
         const elapsedTime = clock.getElapsedTime(); 
 
-        if (model) {
+        if (model && !still) {
             model.rotation.y = elapsedTime * 0.2;
             model.position.y = basePosY + Math.sin(elapsedTime * 1.0) * 0.02;
         } 
